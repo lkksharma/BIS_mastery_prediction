@@ -307,7 +307,7 @@ defaults to `low`, which measured 37 s against 52 s at the model's default on a
 15-question attempt with identical severities; set it empty for the default. When a model answers
 503 "high demand" (common on the newest Flash) or is not available to the key,
 the server moves on to `GEMINI_FALLBACK_MODELS` (default 3.5 → 3.7 → 3.6
-Flash, then `gemini-3.5-flash-lite` as a last resort), and the page credits whichever model
+Flash → `gemini-3-flash-preview`, then `gemini-3.5-flash-lite` → `gemini-3.1-flash-lite` as a last resort), and the page credits whichever model
 actually answered. `curl localhost:8787/api/health` shows the key status and
 model order.
 
